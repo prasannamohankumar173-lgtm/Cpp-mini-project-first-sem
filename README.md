@@ -35,12 +35,10 @@ Project Type
 
 First-Year C++ Mini Project
 
-**Author:**Prasanna Mohankumar
+**Author:** Prasanna Mohankumar
 
-##Project output
+## Project Output
 
 Here is the output of my C++ Goods Vehicle Management System.
 
-![Project output]
-
-(cpp%20mini%20project%20output.png)
+![Project Output](cpp%20mini%20project%20output.png)
