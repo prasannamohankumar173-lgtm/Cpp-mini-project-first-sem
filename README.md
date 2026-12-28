@@ -42,4 +42,5 @@ First-Year C++ Mini Project
 Here is the output of my C++ Goods Vehicle Management System.
 
 ![Project output]
+
 (cpp%20mini%20project%20output.png)
