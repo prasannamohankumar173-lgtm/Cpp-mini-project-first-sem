@@ -1,0 +1,4 @@
+101|Ramesh|TataAce|Chennai|Coimbatore|1000|18|1
+102|Suresh|Bolero|Madurai|Trichy|1500|22|0
+103|Karthik|Eicher|Salem|Chennai|4000|35|0
+123|aaaaa|Lorry|Chennai|Coimbatore|10000|2|0
